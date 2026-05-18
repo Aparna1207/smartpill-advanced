@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="@drawable/bg_header">
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                android:src="@drawable/profiles"
+                android:background="@drawable/circle_bg"
+                android:padding="6dp"/>
+        </RelativeLayout>
+
+        <!-- FORM CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_margin="16dp"
+            android:background="@drawable/card_bg">
+
+            <!-- NAME -->
+            <EditText
+                android:id="@+id/edtName"
+                android:hint="@string/name"
+                android:background="@drawable/edittext_bg"
+                android:padding="14dp"
+                android:layout_marginBottom="14dp"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+            <!-- AGE -->
+            <EditText
+                android:id="@+id/edtAge"
+                android:hint="@string/age"
+                android:inputType="number"
+                android:background="@drawable/edittext_bg"
+                android:padding="14dp"
+                android:layout_marginBottom="14dp"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+            <!-- EMAIL WITH ICON -->
+            <EditText
+                android:id="@+id/edtEmail"
+                android:hint="@string/email"
+                android:inputType="textEmailAddress"
+                android:drawableStart="@drawable/ic_email"
+                android:drawablePadding="10dp"
+                android:background="@drawable/edittext_bg"
+                android:padding="14dp"
+                android:layout_marginBottom="14dp"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+            <!-- PASSWORD WITH LOCK + EYE -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/edittext_bg">
+
+                <EditText
+                    android:id="@+id/edtPassword"
+                    android:hint="@string/password"
+                    android:inputType="textPassword"
+                    android:drawableStart="@drawable/ic_lock"
+                    android:drawablePadding="10dp"
+                    android:background="@android:color/transparent"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="50dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+                <ImageView
+                    android:id="@+id/iconEye"
+                    android:src="@drawable/ic_eye"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="12dp"/>
+            </RelativeLayout>
+
+            <!-- CARETAKER (NO ICON) -->
+            <EditText
+                android:id="@+id/edtCaretaker"
+                android:hint="@string/caretaker_number"
+                android:inputType="phone"
+                android:background="@drawable/edittext_bg"
+                android:padding="14dp"
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+            <!-- BUTTON -->
+            <Button
+                android:id="@+id/btnRegister"
+                android:text="@string/register"
+                android:textColor="#fff"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:background="@drawable/bg_button"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

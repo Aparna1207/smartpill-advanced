@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">smartpill</string>
+
+    <string name="mail">Email</string>
+    <string name="pwd">Password</string>
+    <string name="log">Login</string>
+
+
+
+
+    <string name="snooze">SNOOZE</string>
+    <string name="taken">TAKEN</string>
+    <string name="medicine_time">Medicine Time!</string>
+    <string name="your_health_on_time">Your health, on time</string>
+    <string name="login">Login</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_new_account">Create new account</string>
+    <string name="smartpill_care">SmartPill Care</string>
+
+    <string name="select_alarm_time">Select Alarm Time</string>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="medicine_name">Medicine Name</string>
+    <string name="quantity">Quantity</string>
+
+
+    <string name="managemedicines">manage medicines</string>
+    <string name="ai_assistant_gemini">ai_assistant_gemini</string>
+
+    <string name="adherence_0">Adherence: 0%</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="view_report">View Report</string>
+    <string name="ask_health_question">Ask health question...</string>
+    <string name="send">Send</string>
+
+    <string name="app_logo">App Logo</string>
+    <string name="welcome_to_smartpill">Welcome to SmartPill</string>
+    <string name="your_smart_medicine_reminder_app">Your smart medicine reminder app</string>
+
+
+    <string name="get_started">Get Started</string>
+    <string name="never_miss_your_medicine_again_nsmart_reminders_and_alerts_for_your_health">Never miss your medicine again.\nSmart reminders and alerts for your health.</string>
+
+    <string name="health_dashboard">Health Dashboard</string>
+    <string name="welcome_user">Welcome User</string>
+    <string name="medicines">Medicines</string>
+    <string name="appointments">Appointments</string>
+    <string name="reports">Reports</string>
+    <string name="chatbot">Chatbot</string>
+    <string name="logout">Logout</string>
+    <string name="name">Name</string>
+    <string name="age">Age</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="caretaker_number">Caretaker Number</string>
+    <string name="register">REGISTER</string>
+    <string name="smart_pill">Smart Pill</string>
+
+
+    <string name="regi">register</string>
+    <string name="welcome">Welcome</string>
+    <string name="reg">Register</string>
+    <string name="log_in">Log In</string>
+    <string name="here_you_log_in_securely">Here you log in securely</string>
+    <string name="login_user">login\n</string>
+    <string name="smart_pills">smartpillcare\n</string>
+
+    <string name="notes">Notes</string>
+    <string name="save_appointment">Save Appointment</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="select_time">Select Time</string>
+    <string name="doctor_name">Doctor Name</string>
+
+    <string name="select_date">select date\n</string>
+
+    <string name="open_calendar">Open Calendar</string>
+
+    <string name="added_medicines">Added Medicines</string>
+    <string name="select_a_date">Select a date</string>
+    <string name="upcoming">Upcoming</string>
+
+
+    <!-- Dose Time Spinner Values -->
+    <string-array name="dose_time_array">
+        <item>Morning</item>
+        <item>Afternoon</item>
+        <item>Night</item>
+    </string-array>
+
+
+</resources>
